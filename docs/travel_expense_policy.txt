@@ -1,0 +1,16 @@
+Travel and Expense Policy - Sampaguita Labs Inc. (fictional company for testing)
+
+Approval
+All business travel must be approved by your manager before booking. Trips outside the Philippines also need approval from the department head.
+
+Meals
+The daily meal allowance is 1,000 pesos for travel within the Philippines and 50 US dollars for international travel. Alcohol is not reimbursed.
+
+Hotels
+Book hotels through the company travel portal. The maximum rate is 4,500 pesos per night in the Philippines and 150 US dollars per night abroad.
+
+Transport
+Economy class is required for flights shorter than 6 hours. For longer flights, premium economy is allowed. Grab and taxi rides for business are reimbursed with a receipt.
+
+Submitting expenses
+Submit expense claims in the HR portal within 30 days after the trip, with photos of all receipts. Claims submitted after 30 days may be rejected. Approved expenses are paid with the next salary.

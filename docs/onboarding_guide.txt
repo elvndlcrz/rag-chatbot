@@ -1,0 +1,16 @@
+New Employee Onboarding Guide - Sampaguita Labs Inc. (fictional company for testing)
+
+Your first day
+Arrive at the Angeles City office at 9:30 AM. Bring one valid government ID. You will receive your laptop, company ID card, and accounts for email and chat.
+
+Your buddy
+Every new employee is paired with an onboarding buddy for the first 30 days. Your buddy helps with questions about tools, people, and how work gets done.
+
+First week checklist
+- Set up two-factor authentication on email and code repositories
+- Complete the security awareness training (about 45 minutes)
+- Meet your manager to agree on goals for your first 90 days
+- Join the #general, #announcements, and #it-help chat channels
+
+Probation
+Probation lasts 6 months. You will have check-ins with your manager at 1 month, 3 months, and 5 months. Regularization is confirmed at the end of month 6.

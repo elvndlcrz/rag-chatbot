@@ -1,0 +1,19 @@
+IT Support FAQ - Sampaguita Labs Inc. (fictional company for testing)
+
+How do I reset my password?
+Go to the self-service portal at portal.sampaguitalabs.example and click "Forgot password". You will receive a reset code by SMS. If you are locked out after 5 failed attempts, wait 30 minutes or contact the IT helpdesk.
+
+How do I contact the IT helpdesk?
+Email helpdesk@sampaguitalabs.example or message the #it-help channel. The helpdesk is staffed from 8:00 AM to 8:00 PM on weekdays. Urgent issues outside these hours can be reported by calling the on-call number listed in the HR portal.
+
+How fast will IT respond?
+Urgent issues, like being unable to work at all, get a response within 1 hour. Normal requests get a response within 1 working day.
+
+Which VPN should I use?
+Use the company VPN app, called SecureLink, for all access to internal systems from home. Do not use personal or free VPN services for work.
+
+My laptop is broken. What should I do?
+Report it to the helpdesk with a short description and a photo if possible. IT will send a replacement laptop within 2 working days for employees in Metro Manila and Central Luzon, or within 4 working days elsewhere.
+
+Can I install my own software?
+You may install software from the approved list in the IT portal. Anything else requires approval from IT, which usually takes 3 working days.
