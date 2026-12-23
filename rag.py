@@ -1,10 +1,13 @@
 """RAG chatbot: answers questions from the documents, with citations."""
-from google.genai import types
+import time
+
+from google.genai import types, errors
 
 from search import client, retrieve
 
 MODEL = "gemini-3.5-flash-lite"
-TOP_K = 5   # give the LLM a few extra chunks in case the best one isn't #1
+TOP_K = 5           # give the LLM a few extra chunks in case the best one isn't #1
+MAX_ATTEMPTS = 3    # retries when Gemini is overloaded
 
 SYSTEM = """You answer employee questions for Sampaguita Labs using ONLY the document excerpts provided.
 
@@ -25,7 +28,7 @@ def build_context(chunks: list[dict]) -> str:
     return "\n\n".join(parts)
 
 
-def answer(question: str) -> tuple[str, list[dict]]:
+def _answer_once(question: str) -> tuple[str, list[dict]]:
     """Retrieve chunks, ask the LLM, return the answer and the chunks used."""
     chunks = retrieve(question, k=TOP_K)
     prompt = f"Document excerpts:\n\n{build_context(chunks)}\n\nQuestion: {question}"
@@ -39,6 +42,19 @@ def answer(question: str) -> tuple[str, list[dict]]:
         ),
     )
     return (response.text or "(empty reply)"), chunks
+
+
+def answer(question: str) -> tuple[str, list[dict]]:
+    """Like _answer_once, but retries if Gemini is overloaded (5xx errors)."""
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            return _answer_once(question)
+        except errors.ServerError:
+            if attempt == MAX_ATTEMPTS:
+                raise
+            wait = 2 ** attempt * 2 # 4s, then 8s
+            print(f"    (Gemini busy, retrying in {wait}s...)")
+            time.sleep(wait)
 
 
 def main() -> None:
