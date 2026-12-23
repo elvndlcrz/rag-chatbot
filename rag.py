@@ -52,7 +52,7 @@ def main() -> None:
         reply, chunks = answer(question)
         print(f"\nBot: {reply}")
         # Debug line: shows what the LLM was given, so you can trace mistakes
-        used = ", ".join(f"{c['source']} p{c['page']} ({c['score']:.2f})" for c in chunks)
+        used = ", ".join(f"{c['source']} p{c['page']} ({c['score']:.4f})" for c in chunks)
         print(f"    [retrieved: {used}]")
 
 

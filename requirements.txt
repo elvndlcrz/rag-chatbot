@@ -2,3 +2,4 @@ google-genai
 python-dotenv
 chromadb
 pypdf
+rank-bm25
